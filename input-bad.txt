@@ -1,0 +1,5 @@
+snake 2
+hamster 1
+box turtle 1
+kitten 3
+dog 1
